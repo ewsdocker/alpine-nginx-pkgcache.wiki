@@ -15,5 +15,7 @@ ____
 [GitHub Source](https://github.com/ewsdocker/alpine-nginx-pkgcache)  
 ____  
 
+[NGINX License](https://github.com/ewsdocker/alpine-nginx-pkgcache/wiki/NGINX-License)  
 [alpine-nginx-pkgcache License](https://github.com/ewsdocker/alpine-nginx-pkgcache/wiki/License)  
+
 ____  
