@@ -89,15 +89,15 @@ After running the above command script, and using the settings indicated, the do
 
 ____  
 
-The installation documentation for [ewsdocker/alpine-nginx](https://github.com/ewsdocker/alpine-nginx/wiki) shows 2 different examples to install the server: **Docker Mount** and **Docker Volume**.  
+The installation documentation for [ewsdocker/alpine-nginx](https://github.com/ewsdocker/alpine-nginx/wiki) shows 2 different examples to install the server: **Docker Bind-Mount** and **Docker Volume**.  
 
 The connection of **ewsdocker/alpine-nginx-pkgcache** to the server depends upon the method of installation, as detailed in the 2 following sections.  
 
 ____  
 
-**Docker Mount. (This is the recommended, and default, method)**
+**Docker Bind-Mount. (This is the recommended, and default, method)**
   
-If the **ewsdocker/alpine-nginx** service was installed using the **Docker Mount** example (refer to [ewsdocker/alpine-nginx](https://github.com/ewsdocker/alpine-nginx/wiki)), the _mount_ option is used to mount a **Docker** volume to be used for the _NGINX_ html folder.  
+If the **ewsdocker/alpine-nginx** service was installed using the **Docker Bind-Mount** example (refer to [ewsdocker/alpine-nginx](https://github.com/ewsdocker/alpine-nginx/wiki)), the _mount_ option is used to mount a **Docker** volume to be used for the _NGINX_ html folder.  
 
 The following _docker run_ command creates and starts a client container. It is automatically installed by the _lms-setup-alpine_ script, above:
 
