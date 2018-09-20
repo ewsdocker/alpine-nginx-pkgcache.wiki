@@ -19,6 +19,12 @@ ____
 **Continue to [Quick Start](https://github.com/ewsdocker/alpine-nginx-pkgcache/wiki/QuickStart)** to install, customize and run **ewsdocker/alpine-nginx-pkgcache** !
 ____  
 
+**About pkgcache**  
+
+[pkgcache](https://github.com/ewsdocker/ewsdocker.github.io/wiki/pkgcache) is an exercise designed for use in an in-service training course titled **Advanced Docker Concepts for Information Technology Management and Development Professionals**.  
+
+____  
+
 **Current Release Versions.** 
  
 <ul>
