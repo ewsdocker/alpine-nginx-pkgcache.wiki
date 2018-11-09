@@ -1,4 +1,4 @@
-### ewsdocker/alpine-nginx-pkgcache:3.8.0
+### ewsdocker/alpine-nginx-pkgcache:3.8.1
 
 A NGINX HHTP Web server image based on [ewsdocker/alpine-nginx](https://github.com/ewsdocker/alpine-nginx).  
   
@@ -31,37 +31,38 @@ ____
 <table border=1>
   <thead>
     <tr>
-      <th>Docker Tag</th>
-      <th>Git Version</th>
-      <th>alpine-nginx-pkgcache</th>
-      <th>alpine-nginx Version</th>
-      <th>NGINX Version</th>
+      <th>&nbsp;Docker Tag&nbsp;</th>
+      <th>&nbsp;Git Version&nbsp;</th>
+      <th>&nbsp;alpine-nginx-pkgcache&nbsp;</th>
+      <th>&nbsp;alpine-nginx&nbsp;</th>
+      <th>&nbsp;NGINX&nbsp;</th>
     </tr>
   </thead>
   <tbody>
-    <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
-    <tr>
-      <th>edge</th>
-      <th>3.8.1</th>
-      <th>3.8.0</th>
-      <th>3.8.0</th>
-      <th>1.15.2</th>
-    </tr>
+    <tr><th colspan=5>&nbsp;&nbsp;</th></tr>
     <tr>
       <th>latest</th>
-      <th>3.8.0</th>
-      <th>3.8.0</th>
-      <th>3.8.0</th>
-      <th>1.15.2</th>
+      <th>3.8.1</th>
+      <th>3.8.1</th>
+      <th>3.8.1</th>
+      <th>1.15.6</th>
     </tr>
     <tr>
-      <th>3.8.0</th>
-      <th>3.8.0</th>
-      <th>3.8.0</th>
-      <th>3.8.0</th>
-      <th>1.15.2</th>
+      <th>3.8.1</th>
+      <th>3.8.1</th>
+      <th>3.8.1</th>
+      <th>3.8.1</th>
+      <th>1.15.6</th>
     </tr>
-    <tr><th colspan=4>&nbsp;</th></tr>
+    <tr><th colspan=5>&nbsp;</th></tr>
+    <tr>
+      <th>edge</th>
+      <th>3.8.2</th>
+      <th>3.8.1</th>
+      <th>3.8.1</th>
+      <th>1.15.6</th>
+    </tr>
+    <tr><th colspan=5>&nbsp;</th></tr>
   </tbody>
 </table>  
 </ul>  
