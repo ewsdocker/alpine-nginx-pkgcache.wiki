@@ -3,9 +3,11 @@ A NGINX HHTP Web server image based on [ewsdocker/alpine-nginx](https://github.c
 ____  
 **About pkgcache**  
 
-Learn about the [pkgcache](https://github.com/ewsdocker/ewsdocker.github.io/wiki/pkgcache) project on the [Advanced Docker Concepts - pkgcache](https://github.com/ewsdocker/ewsdocker.github.io/wiki/pkgcache) Wiki page.  
+<ul>  
+<b>alpine-nginx-pkgcache</b> provides a method, using only existing Docker containers and Docker resources, to add files to a permanent file-cache and retrieve selected files from the file-cache by a running <b>Docker build</b> process.  
+</ul>  
 
-____  
+Learn about the <a href="https://github.com/ewsdocker/ewsdocker.github.io/wiki/pkgcache">pkgcache</a> project on the [Advanced Docker Concepts - pkgcache](https://github.com/ewsdocker/ewsdocker.github.io/wiki/pkgcache) Wiki page.  
 
 <table border=1>
   <tr>
@@ -17,8 +19,6 @@ ____
     &nbsp;&nbsp;</td>
   </tr>
 </table>  
-
-____  
 
 **Continue to [Quick Start](https://github.com/ewsdocker/alpine-nginx-pkgcache/wiki/QuickStart)** to install, customize and run **ewsdocker/alpine-nginx-pkgcache** !
 ____  
