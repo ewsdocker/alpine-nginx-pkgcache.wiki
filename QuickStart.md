@@ -10,16 +10,16 @@ The following scripts will download the selected **ewsdocker/alpine-nginx-pkgcac
 
 The <i>default</i> values will install all directories and contents in the <b>docker host</b> user's home directory.  
 
-**ewsdocker/alpine-nginx-pkgcache:3.8.1**
+**ewsdocker/alpine-nginx-pkgcache:3.10.0**
   
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/alpine-nginx-pkgcache-3.8.1:/root \
-               --name=alpine-nginx-pkgcache-3.8.1 \
-           ewsdocker/alpine-nginx-pkgcache:3.8.1 lms-setup-alpine  
+               -v ${HOME}/.config/docker/alpine-nginx-pkgcache-3.10.0:/root \
+               --name=alpine-nginx-pkgcache-3.10.0 \
+           ewsdocker/alpine-nginx-pkgcache:3.10.0 lms-setup-alpine  
 
 ____  
 
@@ -48,7 +48,7 @@ Assuming the values shown above, the following table shows the mapping of the <i
   </tr>
   <tr>
    <td>/root</td>
-   <td>~/.config/docker/alpine-nginx-pkgcache-3.8.1
+   <td>~/.config/docker/alpine-nginx-pkgcache-3.10.0
   </tr>
  </tbody>
 </table>
@@ -71,7 +71,7 @@ The following table shows the setting of container value(s):
 
   <tr>
    <td>LMSBUILD_VERSION</td>
-   <td>Required if a re-tagged version is being installed<br><b><u>For Example</u>:</b><br>&nbsp;&nbsp;<b>docker tag ewsdocker/alpine-nginx-pkgcache:3.8.1 ewsdocker/alpine-nginx-pkgcache:latest</b>.<br>Set to the value of the new <b>docker tag</b><br>&nbsp;&nbsp;e.g. - <b>-e LMSBUILD_VERSION=latest</b>.</td>
+   <td>Required if a re-tagged version is being installed<br><b><u>For Example</u>:</b><br>&nbsp;&nbsp;<b>docker tag ewsdocker/alpine-nginx-pkgcache:3.10.0 ewsdocker/alpine-nginx-pkgcache:latest</b>.<br>Set to the value of the new <b>docker tag</b><br>&nbsp;&nbsp;e.g. - <b>-e LMSBUILD_VERSION=latest</b>.</td>
   </tr>
 
  </tbody>
@@ -106,12 +106,12 @@ The following _docker run_ command creates and starts a client container. It is 
            --mount source=pkgcache,target=/usr/share/nginx/html \
            -p 80:80 \
            --network=pkgnet \
-           --name=alpine-nginx-pkgcache-3.8.1 \
-       ewsdocker/alpine-nginx-pkgcache:3.8.1  
+           --name=alpine-nginx-pkgcache-3.10.0 \
+       ewsdocker/alpine-nginx-pkgcache:3.10.0  
 
 To create and run the container, the following should work from the command-line:
 
-    ~/.local/bin/alpine-nginx-pkgcache-3.8.1  
+    ~/.local/bin/alpine-nginx-pkgcache-3.10.0  
 
 ____  
 
@@ -126,13 +126,13 @@ The following _docker run_ command creates and starts a client container. It is 
            -v ${HOME}/.local/shared/nginx-html:/usr/share/nginx/html \
            -p 80:80 \
            --network=pkgnet \
-           --name=alpine-nginx-pkgcache-3.8.1-v \
-       ewsdocker/alpine-nginx-pkgcache:3.8.1-v  
+           --name=alpine-nginx-pkgcache-3.10.0-v \
+       ewsdocker/alpine-nginx-pkgcache:3.10.0-v  
 
 
 To create and run the container, the following should work from the command-line:
 
-    ~/.local/bin/alpine-nginx-pkgcache-3.8.1-v  
+    ~/.local/bin/alpine-nginx-pkgcache-3.10.0-v  
 
 ____  
   
@@ -140,11 +140,11 @@ ____
 
 The interactive shell may be exited by entering **exit** at the _bash_ prompt, or running the following command from the docker host running the container  
 
-    docker stop alpine-nginx-pkgcache-3.8.1   
+    docker stop alpine-nginx-pkgcache-3.10.0   
 
 or  
 
-    docker stop alpine-nginx-pkgcache-3.8.1-v  
+    docker stop alpine-nginx-pkgcache-3.10.0-v  
 
 The following messages will be output:  
 
